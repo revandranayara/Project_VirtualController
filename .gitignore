@@ -1,0 +1,10 @@
+# Python / Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# File Library DLLs (Penyebab Limit 100MB)
+*.dll 
+
+# File Model (Jika ada)
+hand_landmarker.task
